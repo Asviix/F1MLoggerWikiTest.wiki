@@ -19,6 +19,8 @@ You can include global JS extensions, you can edit the file by clicking `View Di
 
 This method is preferred if you are going to use a lot of functions, as it will reduce Overhead and CPU Usage.
 
+## Functions
+
 ### Raw Time to Time Values
 
 This functions returns the Raw Time found in game (usually <seconds.milliseconds>) to a proper SimHub time value with no rounding.
