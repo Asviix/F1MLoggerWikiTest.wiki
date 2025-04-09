@@ -1,7 +1,6 @@
 ## Requirements
 
 * Cheat Engine
-<br>
 
 ## Steps
 
