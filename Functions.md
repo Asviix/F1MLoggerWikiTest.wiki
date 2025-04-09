@@ -7,13 +7,13 @@ Note: This can only be run in Javascript.
 
 ### 1. Easy Method
 
-@import "D:\F1M\Logging Script\F1Manager2024LoggerWiki\imgs\addFunctionEasy.png"
+![addFunctionEasy](https://github.com/user-attachments/assets/eacde1ab-e0b1-4164-b6b8-fab8bafb7bae)
 
 You can add javascript code that will only run once to avoid overhead, you can put all your functions in here.
 
 ### Advanced Method
 
-@import "D:\F1M\Logging Script\F1Manager2024LoggerWiki\imgs\addFunctionAdvanced.png"
+![addFunctionAdvanced](https://github.com/user-attachments/assets/b3c5783f-2e77-4f4d-b072-c5de10abdc67)
 
 You can include global JS extensions, you can edit the file by clicking `View Directory` and then add the functions in here.
 
