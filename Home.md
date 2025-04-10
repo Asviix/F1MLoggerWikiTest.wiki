@@ -5,11 +5,10 @@ In this wiki you'll be able to find everything needed to use this plugin correct
 ## Table of contents
 - [[Home]]
 - [[Getting Started]]
+- [[FAQ]]
 <br>
 
-1. [[Data Explanation]]
-    1. [[Functions]]
-    1. Session Data
-       1. [[Time Elapsed]]
-       2. [[Track Name]]
-       3. [[Best Session Time]]
+* [[Data Explanation]]
+  * [[Functions]]
+  * **[[Session Data]]**
+  * **[[Driver Data]]**
