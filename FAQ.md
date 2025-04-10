@@ -21,13 +21,17 @@ flowchart LR
         n3
         n4
   end
-    n1 -- Starts --> n2 & n3 & n4 & n6
-    n5 --> n1
+    n1 -- Starts --> n2
+    n1 -- Starts (if enabled) --> n3
+    n1 -- Starts (if enabled) --> n4
+    n1 -- Starts --> n6
+    n5 -- Upload settings --> n1 & n2 & n3 & n4
     n2 -- Sends to --> n3
     n2 -- Sends to --> n4
     n3 -- Exports to --> n10
     n6 --> n7
-    n4 -- Sends to --> n8
+    n4 -- Sends to --> n12
+    n12 -- Reads --> n8
     n8 --> n9
     n7 -- Reads Game's Memory --> n11
     n2 -- Reads --> n11
@@ -43,6 +47,7 @@ flowchart LR
     n9@{ shape: proc, label: "SimHub"}
     n10@{ shape: rounded, label: "CSV Files"}
     n11@{ shape: hexagon, label: "Shared Memory Data"}
+    n12@{ shape: stadium, label: "UDP Server"}
 ```
 
 ## Can we have `this data` or `that data?` ?
