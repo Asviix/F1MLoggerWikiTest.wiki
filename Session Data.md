@@ -1,3 +1,40 @@
+- [Time Elapsed](#time-elapsed)
+    - [Accessing the Data](#accessing-the-data)
+    - [Data Format](#data-format)
+    - [How to Format](#how-to-format)
+      - [Example](#example)
+- [Track Name](#track-name)
+    - [Accessing the Data](#accessing-the-data-1)
+    - [Data Format](#data-format-1)
+- [Best Session Time](#best-session-time)
+    - [Accessing the Data](#accessing-the-data-2)
+    - [Data Format](#data-format-2)
+    - [How to Format](#how-to-format-1)
+      - [Example](#example-1)
+- [Rubber Percentage](#rubber-percentage)
+    - [Accessing the Data](#accessing-the-data-3)
+    - [Data Format](#data-format-3)
+    - [How to Format](#how-to-format-2)
+- [Session Type](#session-type)
+    - [Accessing the Data](#accessing-the-data-4)
+    - [Data Format](#data-format-4)
+    - [Possible Values](#possible-values)
+- [Session Type Short](#session-type-short)
+    - [Accessing the Data](#accessing-the-data-5)
+    - [Data Format](#data-format-5)
+    - [Possible Values](#possible-values-1)
+- [Air Temperature](#air-temperature)
+    - [Accessing the Data](#accessing-the-data-6)
+    - [Data Format](#data-format-6)
+- [Track Temperature](#track-temperature)
+    - [Accessing the Data](#accessing-the-data-7)
+    - [Data Format](#data-format-7)
+- [Weather](#weather)
+    - [Accessing the Data](#accessing-the-data-8)
+    - [Data Format](#data-format-8)
+    - [Possible Values](#possible-values-2)
+
+
 # Time Elapsed
 
 This data reprensents the number of seconds elapsed in the current session.
@@ -57,6 +94,52 @@ return $prop('TelemetryPlugin.rubberState')
 
 ### How to Format
 Just multiply it by 100 to get the percentage value of the rubber on track.
+
+# Session Type
+
+This data represents the type of session currently being run.
+
+### Accessing the Data
+`return $prop('TelemetryPlugin.sessionType')`
+
+### Data Format
+String
+
+### Possible Values
+- "Practice 1"
+- "Practice 2"
+- "Practice 3"
+- "Qualifying 1"
+- "Qualifying 2"
+- "Qualifying 3"
+- "Race"
+- "Sprint"
+- "Sprint Qualifying 1"
+- "Sprint Qualifying 2"
+- "Sprint Qualifying 3"
+
+# Session Type Short
+
+This data represents the short form of the session type.
+
+### Accessing the Data
+`return $prop('TelemetryPlugin.sessionTypeShort')`
+
+### Data Format
+String
+
+### Possible Values
+- "P1"
+- "P2"
+- "P3"
+- "Q1"
+- "Q2"
+- "Q3"
+- "R"
+- "S"
+- "SQ1"
+- "SQ2"
+- "SQ3"
 
 # Air Temperature
 
