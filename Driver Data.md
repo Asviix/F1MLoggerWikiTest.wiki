@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 - [Introduction](#introduction)
     - [How to access the data?](#how-to-access-the-data)
 - [Position](#position)
@@ -99,8 +98,6 @@
     - [Data Format](#data-format-25)
 
 
-=======
->>>>>>> f76ef7940d830e258fdd2c0f356c997284eb76bf
 # Introduction
 
 Unlike the session data, the drivers' data is separated between all 22 drivers in a session, available here:
