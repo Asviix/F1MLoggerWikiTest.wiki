@@ -5,6 +5,5 @@
 <br>
 
 * [[Data Explanation]]
-  * [[Functions]]
   * **[[Session Data]]**
   * **[[Driver Data]]**

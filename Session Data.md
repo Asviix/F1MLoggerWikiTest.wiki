@@ -40,7 +40,7 @@
 This data reprensents the number of seconds elapsed in the current session.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.timeElapsed')`
+`return $prop('F1Manager.session.timeElapsed')`
 
 ### Data Format
 `324` for 5 minutes, 24 seconds. --> Integer
@@ -49,14 +49,14 @@ This data reprensents the number of seconds elapsed in the current session.
 You can use `secondstotimespan()` to convert the time in seconds to a `00:00:00` format
 
 #### Example
-`return secondstotimespan($prop('TelemetryPlugin.timeElapsed'))` returns the time in a proper format.
+`return secondstotimespan($prop('F1Manager.session.timeElapsed'))` returns the time in a proper format.
 
 # Track Name
 
 This data reprensents the track name in a string format
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.trackName')`
+`return $prop('F1Manager.session.trackName')`
 
 ### Data Format
 String
@@ -66,7 +66,7 @@ String
 This data represents the best time recorded across the session.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.bestSessionTime')`
+`return $prop('F1Manager.session.bestSessionTime')`
 
 ### Data Format
 Float  
@@ -78,16 +78,16 @@ You can use the function in [[Functions]] `Raw Time to Time Values` to convert t
 You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-`return formatRaceTime($prop('TelemetryPlugin.bestSessionTime'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.session.bestSessionTime'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.bestSessionTime'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.session.bestSessionTime'))` returns the time in SimHub's Timespan format.
 
 # Rubber Percentage
 
 This data reprensents the amount of rubber on track.
 
 ### Accessing the Data
-return $prop('TelemetryPlugin.rubberState')
+`return $prop('F1Manager.session.rubberState')`
 
 ### Data Format
 `0.67` this data is between 0 (0%) and 1 (100%) --> Integer
@@ -100,7 +100,7 @@ Just multiply it by 100 to get the percentage value of the rubber on track.
 This data represents the type of session currently being run.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.sessionType')`
+`return $prop('F1Manager.session.sessionType')`
 
 ### Data Format
 String
@@ -123,7 +123,7 @@ String
 This data represents the short form of the session type.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.sessionTypeShort')`
+`return $prop('F1Manager.session.sessionTypeShort')`
 
 ### Data Format
 String
@@ -146,7 +146,7 @@ String
 This data reprensents the current Air Temperature in the session in C°.
 
 ### Accessing the Data
-return $prop('TelemetryPlugin.airTemp')
+return $prop('F1Manager.session.airTemp')
 
 ### Data Format
 `29.2793369293213` --> Float
@@ -156,7 +156,7 @@ return $prop('TelemetryPlugin.airTemp')
 This data reprensents the current track temperature in C°.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.trackTemp')`
+`return $prop('F1Manager.session.trackTemp')`
 
 ### Data Format
 `41.4749984741211` --> Float
@@ -166,7 +166,7 @@ This data reprensents the current track temperature in C°.
 This data reprensents the current weather in the session.
 
 ### Accessing the Data
-`return $prop('TelemetryPlugin.weather')`
+`return $prop('F1Manager.session.weather')`
 
 ### Data Format
 String

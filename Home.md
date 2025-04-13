@@ -9,6 +9,5 @@ In this wiki you'll be able to find everything needed to use this plugin correct
 <br>
 
 * [[Data Explanation]]
-  * [[Functions]]
   * **[[Session Data]]**
   * **[[Driver Data]]**
