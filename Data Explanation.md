@@ -1,9 +1,7 @@
 # Data Explanation
 
-In here you can find all available data points and how to use them effectively!
+This section provides details about all available data points and how to use them effectively.
 
-## Table of contents
-
-* [[Data Explanation]]
-  * **[[Session Data]]**
-  * **[[Driver Data]]**
+## Table of Contents
+- [Session Data](Session-Data.md)
+- [Driver Data](Driver-Data.md)
