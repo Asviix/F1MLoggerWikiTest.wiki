@@ -3,6 +3,7 @@
 - [How does this thing work?](#how-does-this-thing-work)
 - [Can we have `this data` or `that data?`](#can-we-have-this-data-or-that-data)
 - [Why are the drivers' names not available?](#why-are-the-drivers-names-not-available)
+- [The CT file is shown as a virus.](#the-ct-file-is-shown-as-a-virus)
 
 ## How does this thing work?
 
