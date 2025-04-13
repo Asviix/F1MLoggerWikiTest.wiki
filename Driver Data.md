@@ -128,7 +128,7 @@ Unlike the session data, the drivers' data is separated between all 22 drivers i
 
 ### How to access the data?
 
-`return $prop('TelemetryPlugin.[CarName]_[DataPoint]')`; for example: `return $prop('TelemetryPlugin.MyTeam1_Position')` will return the position of the driver in the MyTeam1 car.
+`return $prop('F1Manager.[CarName]_[DataPoint]')`; for example: `return $prop('F1Manager.MyTeam1_Position')` will return the position of the driver in the MyTeam1 car.
 
 # Position
 
@@ -140,7 +140,7 @@ Integer
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_Position')`
+For example: `return $prop('F1Manager.MyTeam1_Position')`
 
 # Driver Number
 
@@ -148,7 +148,7 @@ This data returns the current racing number of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_DriverNumber')` will return 31 if that driver is Esteban Ocon.
+For example: `return $prop('F1Manager.MyTeam1_DriverNumber')` will return 31 if that driver is Esteban Ocon.
 
 ### Data Format
 
@@ -160,7 +160,7 @@ This data returns the current Pitstop State of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_PitStopStatus')` will return In Garage if the driver is in the garage during a practice session.
+For example: `return $prop('F1Manager.MyTeam1_PitStopStatus')` will return In Garage if the driver is in the garage during a practice session.
 
 ### Data Format
 
@@ -188,7 +188,7 @@ This data returns the current turn number the driver is at.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_TurnNumber')`
+For example: `return $prop('F1Manager.MyTeam1_TurnNumber')`
 
 ### Data Format
 
@@ -200,7 +200,7 @@ This data returns the current lap that driver is currently in.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_CurrentLap')`
+For example: `return $prop('F1Manager.MyTeam1_CurrentLap')`
 
 ### Data Format
 
@@ -212,7 +212,7 @@ This data returns the current lap time of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_CurrentLapTime')`
+For example: `return $prop('F1Manager.MyTeam1_CurrentLapTime')`
 
 ### Data Format
 
@@ -226,9 +226,9 @@ You can also use SimHub's `secondstotimespan()` function to return it in usable 
 
 #### Example
 
-`return formatRaceTime($prop('TelemetryPlugin.MyTeam1_CurrentLapTime'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.MyTeam1_CurrentLapTime'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.MyTeam1_CurrentLapTime'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.MyTeam1_CurrentLapTime'))` returns the time in SimHub's Timespan format.
 
 # Driver Best Lap
 
@@ -236,7 +236,7 @@ This data returns the best lap time of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_DriverBestLap')`
+For example: `return $prop('F1Manager.MyTeam1_DriverBestLap')`
 
 ### Data Format
 
@@ -250,9 +250,9 @@ You can also use SimHub's `secondstotimespan()` function to return it in usable 
 
 #### Example
 
-`return formatRaceTime($prop('TelemetryPlugin.MyTeam1_DriverBestLap'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.MyTeam1_DriverBestLap'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.MyTeam1_DriverBestLap'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.MyTeam1_DriverBestLap'))` returns the time in SimHub's Timespan format.
 
 # Last S1 Time
 
@@ -260,7 +260,7 @@ This data returns the last Sector 1 Time of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_LastS1Time')`
+For example: `return $prop('F1Manager.MyTeam1_LastS1Time')`
 
 ### Data Format
 
@@ -274,9 +274,9 @@ You can also use SimHub's `secondstotimespan()` function to return it in usable 
 
 #### Example
 
-`return formatRaceTime($prop('TelemetryPlugin.MyTeam1_LastS1Time'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.MyTeam1_LastS1Time'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.MyTeam1_LastS1Time'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.MyTeam1_LastS1Time'))` returns the time in SimHub's Timespan format.
 
 # Last S2 Time
 
@@ -284,7 +284,7 @@ This data returns the last Sector 2 Time of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_LastS2Time')`
+For example: `return $prop('F1Manager.MyTeam1_LastS2Time')`
 
 ### Data Format
 
@@ -298,9 +298,9 @@ You can also use SimHub's `secondstotimespan()` function to return it in usable 
 
 #### Example
 
-`return formatRaceTime($prop('TelemetryPlugin.MyTeam1_LastS2Time'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.MyTeam1_LastS2Time'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.MyTeam1_LastS2Time'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.MyTeam1_LastS2Time'))` returns the time in SimHub's Timespan format.
 
 # Last S3 Time
 
@@ -308,7 +308,7 @@ This data returns the last Sector 3 Time of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_LastS3Time')`
+For example: `return $prop('F1Manager.MyTeam1_LastS3Time')`
 
 ### Data Format
 
@@ -322,9 +322,9 @@ You can also use SimHub's `secondstotimespan()` function to return it in usable 
 
 #### Example
 
-`return formatRaceTime($prop('TelemetryPlugin.MyTeam1_LastS3Time'))` returns the time in a fully precise string.
+`return formatRaceTime($prop('F1Manager.MyTeam1_LastS3Time'))` returns the time in a fully precise string.
 
-`return secondstotimespan($prop('TelemetryPlugin.MyTeam1_LastS3Time'))` returns the time in SimHub's Timespan format.
+`return secondstotimespan($prop('F1Manager.MyTeam1_LastS3Time'))` returns the time in SimHub's Timespan format.
 
 # Speed
 
@@ -332,7 +332,7 @@ This data returns the current speed in KPH of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_Speed')`
+For example: `return $prop('F1Manager.MyTeam1_Speed')`
 
 ### Data Format
 
@@ -344,7 +344,7 @@ This data returns the Engine's RPM of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_Rpm')`
+For example: `return $prop('F1Manager.MyTeam1_Rpm')`
 
 ### Data Format
 
@@ -356,7 +356,7 @@ This data represents the current gear that driver is in.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.RacingBulls1_Gear')`
+For example: `return $prop('F1Manager.RacingBulls1_Gear')`
 
 ### Data Format
 
@@ -368,7 +368,7 @@ This data represents the percentage of charge of that driver's ERS battery.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_Charge')`
+For example: `return $prop('F1Manager.MyTeam1_Charge')`
 
 ### Data Format
 
@@ -384,7 +384,7 @@ This data represents the current Fuel Load in Kilograms of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_Fuel')`
+For example: `return $prop('F1Manager.MyTeam1_Fuel')`
 
 ### Data Format
 
@@ -398,7 +398,7 @@ This data represents the current tyre compound the driver has on his car.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_TyreCompound')`
+For example: `return $prop('F1Manager.MyTeam1_TyreCompound')`
 
 ### Data Format
 
@@ -418,7 +418,7 @@ This data represents the current Tyre Temperature of driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_flTemp')`
+For example: `return $prop('F1Manager.MyTeam1_flTemp')`
 
 You can change `fl` to `fr` `rl` or `rr` to access all 4 Tyres.
 
@@ -432,7 +432,7 @@ This data represents the current Tyre Wear of that driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_flDeg')`
+For example: `return $prop('F1Manager.MyTeam1_flDeg')`
 
 You can change `fl` to `fr` `rl` or `rr` to access all 4 Tyres.
 
@@ -446,7 +446,7 @@ This data represents the current pace mode of the driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_PaceMode')`
+For example: `return $prop('F1Manager.MyTeam1_PaceMode')`
 
 ### Data Format
 
@@ -466,7 +466,7 @@ This data represents the current fuel mode of the driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_FuelMode')`
+For example: `return $prop('F1Manager.MyTeam1_FuelMode')`
 
 ### Data Format
 
@@ -484,7 +484,7 @@ This data represents the current ERS mode of the driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_ERSMode')`
+For example: `return $prop('F1Manager.MyTeam1_ERSMode')`
 
 ### Data Format
 
@@ -503,7 +503,7 @@ This data represents the current DRS mode of the driver.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_DRSMode')`
+For example: `return $prop('F1Manager.MyTeam1_DRSMode')`
 
 ### Data Format
 
@@ -522,7 +522,7 @@ This data represents the current engine temperature of the driver's car.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_EngineTemp')`
+For example: `return $prop('F1Manager.MyTeam1_EngineTemp')`
 
 ### Data Format
 
@@ -534,7 +534,7 @@ This data represents the current wear percentage of the engine.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_EngineDeg')`
+For example: `return $prop('F1Manager.MyTeam1_EngineDeg')`
 
 ### Data Format
 
@@ -546,7 +546,7 @@ This data represents the current wear percentage of the gearbox.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_GearboxDeg')`
+For example: `return $prop('F1Manager.MyTeam1_GearboxDeg')`
 
 ### Data Format
 
@@ -558,7 +558,7 @@ This data represents the current wear percentage of the ERS system.
 
 ### Accessing the Data
 
-For example: `return $prop('TelemetryPlugin.MyTeam1_ERSDeg')`
+For example: `return $prop('F1Manager.MyTeam1_ERSDeg')`
 
 ### Data Format
 
