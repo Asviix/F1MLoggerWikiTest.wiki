@@ -26,7 +26,7 @@ flowchart LR
 
 ## The CT file is shown as a virus.
 
-This is common for Cheat Engine Tables, since the program reads memory, Windows sees it as a thread.
+This is common for Cheat Engine Tables, since the program reads memory, Windows sees it as a threat.
 
 The file is obviously completely safe, you can see the code yourself in the CT file or in the GitHub.
 
