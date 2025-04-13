@@ -3,7 +3,7 @@
 - [[Getting Started]]
 - [[FAQ]]
 - [[Settings]]
-- [CSV Exporter](CSV-Exporter.md)
+- [[CSV Exporter]]
 <br>
 
 * [[Data Explanation]]
