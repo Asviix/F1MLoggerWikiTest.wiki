@@ -6,7 +6,7 @@
 
 1. Download the latest release.
 2. Install the SimHub Plugin.
-   2. Move the `F1Manager2024F1Plugin.dll` to the root of your SimHub installation
+   1. Move the `F1Manager2024F1Plugin.dll` to the root of your SimHub installation
 3. Start your game and get into any session.
 4. Put `LoggingTable.CT` anywhere you like.
    1. Start the program.
