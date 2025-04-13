@@ -17,3 +17,7 @@ The **CSV Exporter** is a tool designed to export data from selected drivers int
 - Analyze driver performance over time.  
 - Compare metrics between multiple drivers.  
 - Generate custom reports for team strategies.
+
+## Warning  
+
+Tracking a large number of drivers (6 or more) can result in significant storage usage due to the high volume of data being logged. Ensure you have sufficient disk space available before exporting large datasets.
