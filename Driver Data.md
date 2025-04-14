@@ -148,13 +148,10 @@ Float
 `32.0780029296875` for 32 seconds, and decimals.
 
 ### How to format
-You can use the function in [[Functions]] `Raw Time to Time Values` to convert the raw time to a formatted time with full precision
 
-You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
+You can use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-
-`return formatRaceTime($prop('F1Manager.MyTeam1_CurrentLapTime'))` returns the time in a fully precise string.
 
 `return secondstotimespan($prop('F1Manager.MyTeam1_CurrentLapTime'))` returns the time in SimHub's Timespan format.
 
@@ -196,13 +193,10 @@ Float
 `32.0780029296875` for 34 seconds, and decimals.
 
 ### How to format
-You can use the function in [[Functions]] `Raw Time to Time Values` to convert the raw time to a formatted time with full precision
 
-You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
+You can use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-
-`return formatRaceTime($prop('F1Manager.MyTeam1_LastS1Time'))` returns the time in a fully precise string.
 
 `return secondstotimespan($prop('F1Manager.MyTeam1_LastS1Time'))` returns the time in SimHub's Timespan format.
 
@@ -220,13 +214,10 @@ Float
 `32.0780029296875` for 34 seconds, and decimals.
 
 ### How to format
-You can use the function in [[Functions]] `Raw Time to Time Values` to convert the raw time to a formatted time with full precision
 
-You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
+You can use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-
-`return formatRaceTime($prop('F1Manager.MyTeam1_LastS2Time'))` returns the time in a fully precise string.
 
 `return secondstotimespan($prop('F1Manager.MyTeam1_LastS2Time'))` returns the time in SimHub's Timespan format.
 
@@ -244,13 +235,10 @@ Float
 `32.0780029296875` for 34 seconds, and decimals.
 
 ### How to format
-You can use the function in [[Functions]] `Raw Time to Time Values` to convert the raw time to a formatted time with full precision
 
-You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
+You can use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-
-`return formatRaceTime($prop('F1Manager.MyTeam1_LastS3Time'))` returns the time in a fully precise string.
 
 `return secondstotimespan($prop('F1Manager.MyTeam1_LastS3Time'))` returns the time in SimHub's Timespan format.
 

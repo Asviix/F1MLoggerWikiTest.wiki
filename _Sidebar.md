@@ -1,11 +1,9 @@
 # Table of Contents
 - [[Home]]
 - [[Installation]]
+- [[Setup]]
+- [[How it Works]]
+- [[How to Use]]
 - [[FAQ]]
-- [[Settings]]
-- [[CSV Exporter]]
-<br>
-
-* [[Data Explanation]]
-  - [[Session Data]]
-  - [[Driver Data]]
+- [[Data Explanation]]
+- [[Troubleshooting]]

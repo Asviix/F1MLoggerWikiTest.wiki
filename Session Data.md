@@ -45,12 +45,10 @@ Float
 `92.0780029296875` for 5 minutes, 24 seconds, and decimals.
 
 ### How to Format
-You can use the function in [[Functions]] `Raw Time to Time Values` to convert the raw time to a formatted time with full precision
 
-You can also use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
+You can use SimHub's `secondstotimespan()` function to return it in usable SimHub's Timespan Value.
 
 #### Example
-`return formatRaceTime($prop('F1Manager.session.bestSessionTime'))` returns the time in a fully precise string.
 
 `return secondstotimespan($prop('F1Manager.session.bestSessionTime'))` returns the time in SimHub's Timespan format.
 
