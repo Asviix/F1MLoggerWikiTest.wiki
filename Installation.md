@@ -18,7 +18,7 @@ I use to read memory for the game at specific points, where the data I need is l
 
 SimHub's plugins are fairly easy to install. Just drop them in the root of the dll where SimHub is installed, typically in `C:\Program Files`.
 
-**INSERT IMAGE**
+![image](https://github.com/user-attachments/assets/c3288199-7130-47f8-864a-257d71f2708a)
 
 ## Start the Logging Plugin
 
@@ -32,7 +32,7 @@ SimHub's plugins are fairly easy to install. Just drop them in the root of the d
 - If prompted, enable the Plugin and the Left Side-bar Menu
 - Go to the Plugin's settings in the Left Side-bar.
 - A menu like this should appear:
-**IMAGE**
+![image](https://github.com/user-attachments/assets/2225bd54-7947-4fec-b175-77de9dfeaa31)
 - The details of what each settings does is detailled in [[Settings]]
 - Make sure you set the `Path` setting to the `F1Manager_Telemetry` file that Cheat Engine created in the same folder folder as where `LoggingTable.CT` is located.
 - The plugin is now correctly configured!
