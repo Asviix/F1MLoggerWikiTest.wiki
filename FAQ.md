@@ -2,6 +2,7 @@
 
 ## Table of Contents
 - [How does this plugin work?](#how-does-this-plugin-work)
+- [What is a Shared Memory File (MMF)?](#what-is-a-shared-memory-file-mmf)
 - [Can this work for F1 Manager 2022/2023?](#can-this-work-for-f1-manager-20222023)
 - [Can we have additional data points?](#can-we-have-additional-data-points)
 - [Why are the drivers' names not available?](#why-are-the-drivers-names-not-available)
