@@ -26,6 +26,23 @@ flowchart LR
 
 Basically, I use Cheat Engine to read memory from the game, the data is then parsed as JSON and sent into a Shared Memory File, that file is read by the plugin to display that data in SimHub!
 
+### What is a Shared Memory File (MMF)?
+
+A Shared Memory File (MMF) is a mechanism that allows multiple processes to access the same block of memory, enabling efficient data sharing between them. In the context of this plugin, the MMF acts as a bridge between Cheat Engine and the SimHub plugin.
+
+### How it works:
+1. **Cheat Engine**: Reads memory from the F1 Manager 2024 game process and extracts relevant data points such as car telemetry, session information, and weather conditions.
+2. **Shared Memory File**: Cheat Engine writes this data into the MMF at a high frequency (e.g., 100Hz). The MMF is essentially a binary file that resides in memory and can be accessed by other processes.
+3. **SimHub Plugin**: The plugin reads the data from the MMF and parses it into a format that SimHub can use to display dashboards, charts, and other telemetry visualizations.
+
+### Why use a Shared Memory File?
+- **Performance**: MMFs are highly efficient for inter-process communication (IPC) because they avoid the overhead of traditional file I/O or network communication.
+- **Real-Time Updates**: The MMF allows data to be updated and accessed in real-time, which is critical for telemetry applications where latency can impact the user experience.
+- **Compatibility**: Since Cheat Engine and the SimHub plugin operate in different environments (32-bit vs. 64-bit), the MMF provides a neutral ground for data exchange without requiring direct memory access between the two.
+- **Simplicity**: Using an MMF simplifies the architecture by decoupling the data producer (Cheat Engine) from the consumer (SimHub plugin). This modular approach makes the system easier to maintain and extend.
+
+By leveraging a Shared Memory File, the plugin ensures smooth and efficient communication between the game and SimHub, enabling users to access detailed telemetry data in real-time.
+
 ### Can this work for F1 Manager 2022/2023?
 
 I honestly have no idea. I have not yet tried, I want to finish building the plugin for F1 Manager 2024 first, then focus on making it compatible with the other titles.
