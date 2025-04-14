@@ -2,6 +2,7 @@
 
 ## Table of Contents
 - [How does this plugin work?](#how-does-this-plugin-work)
+- [Can this work for F1 Manager 2022/2023?](#can-this-work-for-f1-manager-20222023)
 - [Can we have additional data points?](#can-we-have-additional-data-points)
 - [Why are the drivers' names not available?](#why-are-the-drivers-names-not-available)
 - [The CT file is flagged as a virus.](#the-ct-file-is-flagged-as-a-virus)
@@ -24,6 +25,10 @@ flowchart LR
 ```
 
 Basically, I use Cheat Engine to read memory from the game, the data is then parsed as JSON and sent into a Shared Memory File, that file is read by the plugin to display that data in SimHub!
+
+### Can this work for F1 Manager 2022/2023?
+
+I honestly have no idea. I have not yet tried, I want to finish building the plugin for F1 Manager 2024 first, then focus on making it compatible with the other titles.
 
 ### The CT file is flagged as a virus.
 

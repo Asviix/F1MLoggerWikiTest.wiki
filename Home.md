@@ -4,7 +4,7 @@ In this wiki, you'll find everything you need to use this plugin correctly and e
 
 ## Table of Contents
 - [[Home]]
-- [[Getting Started]]
+- [[Installation]]
 - [[FAQ]]
 - [[Settings]]
 - [[CSV Exporter]]

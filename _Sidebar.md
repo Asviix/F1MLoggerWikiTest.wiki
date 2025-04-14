@@ -1,6 +1,6 @@
 # Table of Contents
 - [[Home]]
-- [[Getting Started]]
+- [[Installation]]
 - [[FAQ]]
 - [[Settings]]
 - [[CSV Exporter]]
