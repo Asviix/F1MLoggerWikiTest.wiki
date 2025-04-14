@@ -35,8 +35,12 @@ The source code of the `.CT` file is available in the repo in `src/Code.lua`.
 - Drop the file anywhere you'd like.
   - Preferably not in your `C:` drive, as SimHub might not have the permission to read there.
 
+<<<<<<< HEAD
 ## SimHub
 If you're here, I assume you already know what SimHub is and how to use it, if not, check tutorials online.
+=======
+![image](https://github.com/user-attachments/assets/c3288199-7130-47f8-864a-257d71f2708a)
+>>>>>>> c2c2728f31cae74c88a780df9ca606ee9bfa07df
 
 ##### Installing the plugin
 Installing plugins in SimHub is really straightforward; Just drop the `.dll` file from the latest release in the root directory of SimHub (usually `C:\ProgramFiles\SimHub`)
@@ -58,4 +62,24 @@ In these settings, you'll find multiple settings, which are explained in [[Setup
 - Make sure the game is running
 - Start `LoggingTable.CT`
 - Start SimHub
+<<<<<<< HEAD
 - Create a Dashboard or access the data how you'd like.
+=======
+- If prompted, enable the Plugin and the Left Side-bar Menu
+- Go to the Plugin's settings in the Left Side-bar.
+- A menu like this should appear:
+![image](https://github.com/user-attachments/assets/2225bd54-7947-4fec-b175-77de9dfeaa31)
+- The details of what each settings does is detailled in [[Settings]]
+- Make sure you set the `Path` setting to the `F1Manager_Telemetry` file that Cheat Engine created in the same folder folder as where `LoggingTable.CT` is located.
+- The plugin is now correctly configured!
+
+## Accessing the data in an overlay
+
+- You need to use SimHub Dash Studio to display the data.
+- You can use [This excellent tutorial](https://www.youtube.com/watch?v=oMfM26bKSfs&list=PLj6IWctON6wbdZOrq6pEc9YtEKVG5R3iz) to learn how to use it.
+- The list of data you can access from the is detailled in [[Session Data]] and [[Driver Data]].
+
+## You're done!
+
+If you have any more questions, feel free to ask me on `asviix` in discord or in the overtake.gg forums, I'll make sure to answer your questions asap!
+>>>>>>> c2c2728f31cae74c88a780df9ca606ee9bfa07df
