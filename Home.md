@@ -9,7 +9,7 @@
 - [[Installation]]
 - [[Features]]
 - [[How it Works]]
-- [[How to Use]]
+- How to Use
   - [[Live Telemetry Data]]
   - [[CSV Exporter]]
   - [[Data History]]
