@@ -1,13 +1,17 @@
 # FAQ (Frequently Asked Questions)
 
 ## Table of Contents
-- [How does this plugin work?](#how-does-this-plugin-work)
-- [What is a Shared Memory File (MMF)?](#what-is-a-shared-memory-file-mmf)
-- [Can this work for F1 Manager 2022/2023?](#can-this-work-for-f1-manager-20222023)
-- [Can we have additional data points?](#can-we-have-additional-data-points)
-- [Why are the drivers' names not available?](#why-are-the-drivers-names-not-available)
-- [The CT file is flagged as a virus.](#the-ct-file-is-flagged-as-a-virus)
-- [Why use Cheat Engine?](#why-use-cheat-engine)
+- [FAQ (Frequently Asked Questions)](#faq-frequently-asked-questions)
+  - [Table of Contents](#table-of-contents)
+    - [How does this plugin work?](#how-does-this-plugin-work)
+    - [What is a Shared Memory File (MMF)?](#what-is-a-shared-memory-file-mmf)
+      - [How it works](#how-it-works)
+      - [Why use a Shared Memory File?](#why-use-a-shared-memory-file)
+    - [Can this work for F1 Manager 2022/2023?](#can-this-work-for-f1-manager-20222023)
+    - [The CT file is flagged as a virus.](#the-ct-file-is-flagged-as-a-virus)
+    - [Can we have additional data points?](#can-we-have-additional-data-points)
+    - [Why are the drivers' names not available?](#why-are-the-drivers-names-not-available)
+    - [Why use Cheat Engine?](#why-use-cheat-engine)
 
 ---
 
@@ -31,12 +35,12 @@ Basically, I use Cheat Engine to read memory from the game, the data is then par
 
 A Shared Memory File (MMF) is a mechanism that allows multiple processes to access the same block of memory, enabling efficient data sharing between them. In the context of this plugin, the MMF acts as a bridge between Cheat Engine and the SimHub plugin.
 
-### How it works:
+#### How it works
 1. **Cheat Engine**: Reads memory from the F1 Manager 2024 game process and extracts relevant data points such as car telemetry, session information, and weather conditions.
 2. **Shared Memory File**: Cheat Engine writes this data into the MMF at a high frequency (e.g., 100Hz). The MMF is essentially a binary file that resides in memory and can be accessed by other processes.
 3. **SimHub Plugin**: The plugin reads the data from the MMF and parses it into a format that SimHub can use to display dashboards, charts, and other telemetry visualizations.
 
-### Why use a Shared Memory File?
+#### Why use a Shared Memory File?
 - **Performance**: MMFs are highly efficient for inter-process communication (IPC) because they avoid the overhead of traditional file I/O or network communication.
 - **Real-Time Updates**: The MMF allows data to be updated and accessed in real-time, which is critical for telemetry applications where latency can impact the user experience.
 - **Compatibility**: Since Cheat Engine and the SimHub plugin operate in different environments (32-bit vs. 64-bit), the MMF provides a neutral ground for data exchange without requiring direct memory access between the two.

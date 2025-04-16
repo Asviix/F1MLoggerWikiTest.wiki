@@ -1,9 +1,12 @@
 # Table of Contents
 - [[Home]]
-- [[Installation]]
-- [[Setup]]
-- [[How it Works]]
-- [[How to Use]]
 - [[FAQ]]
+- [[Installation]]
+- [[Features]]
+- [[How it Works]]
+- How to Use
+  - [[Live Telemetry Data]]
+  - [[CSV Exporter]]
+  - [[Data History]]
 - [[Data Explanation]]
-- [[Troubleshooting]]
+- [[TroubleShooting]]

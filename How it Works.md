@@ -1,19 +1,18 @@
-## Contents
-1. [Memory Reading](#memory-reading)  
-2. [C# Plugin](#c-plugin)  
-    - [Data Parsing](#data-parsing)  
-    - [Properties](#properties)  
-    - [CSV Exporter](#csv-exporter)  
-      - [CSV Files](#csv-files)  
-3. [SimHub](#simhub)  
-    - [SimHub Dash Studio](#simhub-dash-studio)  
+- [Memory Reading](#memory-reading)
+- [C# Plugin](#c-plugin)
+        - [Data Parsing](#data-parsing)
+        - [Properties](#properties)
+      - [CSV Exporter](#csv-exporter)
+        - [CSV Files](#csv-files)
+- [SimHub](#simhub)
+        - [SimHub Dash Studio](#simhub-dash-studio)
 
 ## Memory Reading
 - This plugin makes use of `Cheat Engine`'s ability to read memory from a process.
 - The `LoggingTable.CT` follows the correct addresses and upload the data to a Shared Memory File at a frequency of 100Hz. (100 Updates every second)
 
 ## C# Plugin
-
+---
 ###### Data Parsing
 - The Plugin reads the data from the Shared Memory File
 
@@ -28,6 +27,7 @@
 - This feature is useful for tracking performance metrics or debugging purposes.
 
 ## SimHub
+---
 ###### SimHub Dash Studio
 
 - SimHub Dash Studio is a powerful tool for creating custom dashboards and overlays for racing simulators and other games.

@@ -13,24 +13,24 @@ This guide will help you resolve common issues encountered while using the F1Man
 - **Solution:** 
   1. Open the `.CT` file in Cheat Engine.
   2. Attach it to the `F1Manager24.exe` process.
-  3. Ensure the memory-mapped file is being created.
+  3. Ensure the memory-mapped file is being created successfully.
 
 ### 3. Data Not Updating in SimHub
-- **Cause:** Shared Memory File is not being read.
+- **Cause:** The shared memory file is not being read.
 - **Solution:** 
   1. Verify the path to the `F1Manager_Telemetry` file in the plugin settings.
-  2. Ensure the `.CT` file is running and updating the shared memory.
+  2. Ensure the `.CT` file is running and actively updating the shared memory.
 
 ### 4. CSV Exporter Not Working
-- **Cause:** Exporter is not enabled or path is incorrect.
+- **Cause:** The exporter is not enabled, or the path is incorrect.
 - **Solution:** 
   1. Enable the exporter in the plugin settings.
-  2. Set a valid path for the CSV files.
+  2. Set a valid path for the CSV files in the settings.
 
 ### 5. Drivers' Data Missing
-- **Cause:** Drivers not selected in the plugin settings.
+- **Cause:** Drivers are not selected in the plugin settings.
 - **Solution:** Select the drivers to track in the **Tracked Drivers** section and save the selection.
 
 ---
 
-If your issue persists, please refer to the [FAQ](./FAQ.md) or contact support.
+If your issue persists, please refer to the [[FAQ]] or contact support for further assistance.
