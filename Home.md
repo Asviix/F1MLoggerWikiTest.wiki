@@ -12,6 +12,7 @@
 - How to Use
   - [[Live Telemetry Data]]
   - [[CSV Exporter]]
+  - [[Car Focus Data]]
   - [[Data History]]
 - [[Data Explanation]]
 - [[FAQ]]

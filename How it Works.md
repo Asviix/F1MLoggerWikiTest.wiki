@@ -8,8 +8,8 @@
         - [SimHub Dash Studio](#simhub-dash-studio)
 
 ## Memory Reading
-- This plugin makes use of `Cheat Engine`'s ability to read memory from a process.
-- The `LoggingTable.CT` follows the correct addresses and upload the data to a Shared Memory File at a frequency of 100Hz. (100 Updates every second)
+- This plugin makes use of a custom C# Executable to read memory from a process.
+- The Script follows the correct addresses and upload the data to a Shared Memory File at a frequency of 100Hz. (100 Updates every second)
 
 ## C# Plugin
 ---

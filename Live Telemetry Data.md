@@ -13,7 +13,7 @@ This guide explains how to use the live telemetry data feature of the F1Manager2
 
 ## Prerequisites
 1. Ensure the F1Manager2024Logger plugin is installed and configured in SimHub.
-2. Start F1 Manager 2024 and ensure the `LoggingTable.CT` file is running in Cheat Engine.
+2. Start F1 Manager 2024 and ensure the `MemoryReader.exe` is running.
 3. Open SimHub and verify that the plugin is enabled.
 
 ---
@@ -56,7 +56,7 @@ To display the current speed of a driver:
 ---
 
 ## Troubleshooting
-- If data is not updating, ensure the `LoggingTable.CT` file is running and attached to the game process.
+- If data is not updating, ensure the `MemoryReader.exe` is running and attached to the game process.
 - Verify that the plugin is enabled in SimHub and the correct path to the shared memory file is set in the plugin settings.
 
 For additional help, refer to the [[Troubleshooting]] page.
