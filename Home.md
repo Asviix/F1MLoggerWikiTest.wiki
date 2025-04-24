@@ -1,45 +1,46 @@
-<p align="center">
-    <img src="https://i.imgur.com/AwMWQiX.png" width="400">
-</p>
+<div style="display: flex; align-items: center; justify-content:center">
+    <img src="https://i.imgur.com/sHKYZTk.png" width="400">
+</div>
+<h1 align="center">F1 Manager 2024 Logger</h1>
 
 # Home
 
-## Table of Contents
-- [[Home]]
-- [[Installation]]
-- [[Features]]
-- [[How it Works]]
-- How to Use
-  - [[Live Telemetry Data]]
-  - [[CSV Exporter]]
-  - [[Car Focus Data]]
-  - [[Data History]]
-- [[Data Explanation]]
-- [[FAQ]]
-- [[TroubleShooting]]
+---
+
+## What is the F1Manager2024 SimHub Plugin?
+
+F1 Manager 2024 provides limited access to detailed race data. For instance, players cannot view precise tyre wear percentages or fuel levels, and much of the available information is overly simplified or rounded. This lack of accuracy makes it difficult to plan effective race strategies.
+
+The F1Manager2024 SimHub Plugin bridges this gap by offering players access to raw, unfiltered data, enabling more informed decision-making.
+
+### Evolution of the Plugin
+
+The plugin has undergone significant development. It began as a Python script that read shared memory and transmitted data to SimHub via UDP. Over time, it evolved into a robust C# plugin that directly accesses shared memory, offering improved performance and reduced CPU usage.
 
 ---
 
-## What is F1Manager2024 SimHub Plugin?
+## Why Use This Plugin?
 
-In F1 Manager 2024, the data available to players is limited. For example, individual tyre wear percentages are not accessible, and much of the data is heavily rounded, making strategy planning challenging.
+This plugin is designed for players who value precision and control. By providing access to accurate and detailed telemetry data, it empowers users to:
 
-This plugin aims to remove those limitations.
-
-### History of the Plugin
-
-The plugin had a challenging start, evolving from Python scripts to a fully-fledged C# plugin. Initially, data was read from shared memory using Python and sent to SimHub via UDP. Now, the C# plugin reads the shared memory directly, significantly reducing CPU usage.
+- Optimize race strategies with confidence.
+- Analyze raw data for deeper insights.
+- Overcome the limitations of the game's default data presentation.
 
 ---
 
-## What is the Plugin for?
+## Why Does Data Accuracy Matter?
 
-This plugin is for players who want full control over their race strategies, enjoy analyzing raw data, and dislike having critical information hidden from them.
+Accurate data is crucial for making informed decisions during a race. This plugin solves several key issues:
+
+- **Hidden Information**: Gain access to critical data like tyre wear percentages and fuel levels that are otherwise unavailable.
+- **Telemetry Access**: View telemetry data from other cars to better understand race dynamics.
+- **Precision**: Avoid relying on heavily rounded data, which can lead to suboptimal strategies.
+
+By using this plugin, players can unlock the full potential of F1 Manager 2024, transforming their racing experience.
 
 ---
 
-## What Problem does the Plugin Solve?
+###### F1 Manager 2024 SimHub Plugin
 
-- Hidden data, such as tyre wear and fuel levels.
-- Lack of access to other cars' telemetry data.
-- Heavily rounded data that hinders precise strategy planning.
+###### Copyright: Thomas DEFRANCE - 2025
